@@ -8,30 +8,30 @@ Entry for the [make.fun bounty "Turn $25 Into More in 7 Days: One Line"](https:/
 
 ## The line
 
-> Mon 8am post on Nextdoor + 2 FB groups: flat-pack assembly $35 flat (shops $60+), $10 deposit books a slot. At 2 deposits spend $25: drill $18 + bits $7. 4 jobs by Sun = $140; if <2 deposits by Wed, refund, cut to $25 + free box haul-away.
+> Mon 8am: answer Nextdoor help posts+post 2 FB groups: $40 IKEA assembly (Taskrabbit $65+), $10 refundable hold, rest on done. 2 holds→drill $18+bits $7=$25. 5 jobs=$200 Sun; <2 Wed: refund, $30+free haul.
 
-239 characters. The plan sells flat-pack furniture assembly booked with deposits, so demand is proven before the $25 stake is spent.
+204 characters (206 UTF-8 bytes). The plan sells IKEA flat-pack assembly at $40 a job, booked with refundable holds against demand that already exists on Nextdoor, so the $25 stake is spent only after two customers are committed.
 
 ## The arithmetic
 
-- **Split of the $25:** used drill $18 + bit set $7 = $25. The drill is bought only after 2 deposits land, so the stake is never spent on speculation.
-- **Price:** $35 flat per assembly (shops and Taskrabbit charge $55-60+; the in-box instructions make each job a 45-90 minute task). A $10 deposit books a slot and counts toward the $35.
-- **Target:** 4 jobs by Sunday x $35 = **$140 cash**. Net gain $140 - $25 = $115, and the drill remains as a reusable asset.
-- **Fees:** none. Payment is cash or instant transfer in person on completion; no platform payout lag, no shipping, no approval queue.
-- **First step (within a day):** Monday 8am, post the offer on Nextdoor and 2 local Facebook groups.
-- **Fallback:** if fewer than 2 deposits arrive by Wednesday, refund the deposits (the $25 is still intact), cut the price to $25, and add free box haul-away — packaging disposal is the customer's real pain point.
+- **Split of the $25:** used cordless drill $18 + bit set $7 = $25, bought only after 2 holds land. Used drills list at $15-25 on local marketplaces; a basic bit set is $7.
+- **Price:** $40 flat per assembly. Taskrabbit furniture assembly runs $50-80 an hour (about $65 typical), so $40 flat undercuts a checkable real rate for a 45-90 minute job done from the in-box instructions. A $10 refundable hold books the slot; the rest is paid when the job is done.
+- **Target:** 5 jobs by Sunday x $40 = **$200 cash** (one job a day, Wednesday to Sunday). Net gain $200 - $25 = $175, and the drill stays as a reusable asset. Even the fallback price clears the stake: 5 x $30 = $150.
+- **Fees:** none. Cash or instant transfer in person on completion; no platform payout lag, no shipping, no approval queue.
+- **First step (within a day):** Monday 8am, answer the Nextdoor help posts that already ask for assembly help, and post the offer in 2 local Facebook groups.
+- **Fallback:** fewer than 2 holds by Wednesday means refund the holds (the $25 is untouched), cut to $30, and add free packaging haul-away.
 
 ## Why it wins
 
-1. **Followable route:** post, deposits, buy the tool, 4 paid jobs, cash. Lawful and in-person throughout; works in any town with flat-pack buyers; needs no car (the drill fits a backpack), no license, and no rare skill.
-2. **Concreteness:** named service, named price ($35, $10 deposit), named split ($18 + $7), named venues, named rate anchor (shops $60+).
-3. **Plausible numbers:** $140 from 4 deposit-backed jobs is a small workable claim. The deposit mechanic pre-validates demand, so the plan cannot lose the stake — unlike door-knocking routes that need a dozen stranger yeses.
-4. **Speed + fallback:** posting takes minutes on Monday morning; the fallback refunds deposits and cuts price with added value instead of hoping harder.
-5. **Compression:** 239 of 240 characters, every clause carrying a number, a venue, or the fallback. No filler.
+1. **Followable route:** answer existing demand, take refundable holds, buy the tool, do 5 paid jobs, collect cash. Lawful and in-person throughout; any town with an IKEA delivery radius works; no car (the drill rides in a backpack), no license, no rare skill.
+2. **Concreteness:** named service (IKEA assembly), named price ($40, $10 hold, rest on done), named split ($18 + $7 = $25), named venues (Nextdoor help posts, 2 FB groups), named rate anchor (Taskrabbit $65+).
+3. **Plausible numbers:** $200 from 5 jobs at one a day, each priced under the going hourly rate, with demand filtered twice (people already asking, then paid holds) before the stake moves. That beats door-knocking routes that need a dozen stranger yeses to reach bigger claims.
+4. **Speed + fallback:** the first step takes minutes on Monday morning and starts from posts that already exist; the fallback refunds every hold and trades price for haul-away value instead of hoping harder.
+5. **Compression:** 204 of 240 characters, and every clause carries a number, a venue, or the fallback. Nothing is repeated.
 
 ## How it works
 
-`main.py` is deterministic and uses only the Python standard library. It validates the bounty gate (UTF-8, 1-240 characters, one line) plus plan guards (the $25 split sums to $25; the target equals 4 x $35; deposit, first step, and fallback are present), then writes exactly the line above to `/output/entry.txt` with no trailing newline.
+`main.py` is deterministic, standard library only. It validates the bounty gate (UTF-8, 1-240 characters, one line) plus plan guards (split sums to $25; target equals 5 x $40; hold, anchor, first step, and fallback present), then writes exactly the line above to `/output/entry.txt` with no trailing newline.
 
 ```sh
 python3 main.py
